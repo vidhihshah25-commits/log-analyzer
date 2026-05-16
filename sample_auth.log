@@ -1,0 +1,26 @@
+May 15 10:00:01 server sshd[1234]: Failed password for root from 192.168.1.100 port 22 ssh2
+May 15 10:00:02 server sshd[1235]: Failed password for root from 192.168.1.100 port 22 ssh2
+May 15 10:00:03 server sshd[1236]: Failed password for root from 192.168.1.100 port 22 ssh2
+May 15 10:00:04 server sshd[1237]: Failed password for root from 192.168.1.100 port 22 ssh2
+May 15 10:00:05 server sshd[1238]: Failed password for root from 192.168.1.100 port 22 ssh2
+May 15 10:01:00 server sshd[1240]: Failed password for admin from 10.0.0.50 port 22 ssh2
+May 15 10:01:01 server sshd[1241]: Failed password for admin from 10.0.0.50 port 22 ssh2
+May 15 10:01:02 server sshd[1242]: Failed password for admin from 10.0.0.50 port 22 ssh2
+May 15 10:01:03 server sshd[1243]: Failed password for admin from 10.0.0.50 port 22 ssh2
+May 15 10:01:04 server sshd[1244]: Failed password for admin from 10.0.0.50 port 22 ssh2
+May 15 10:01:05 server sshd[1245]: Failed password for admin from 10.0.0.50 port 22 ssh2
+May 15 10:01:06 server sshd[1246]: Failed password for admin from 10.0.0.50 port 22 ssh2
+May 15 10:02:00 server sshd[1250]: Failed password for admin from 10.0.0.50 port 22 ssh2
+May 15 10:02:01 server sshd[1251]: Failed password for admin from 10.0.0.50 port 22 ssh2
+May 15 10:02:02 server sshd[1252]: Failed password for admin from 10.0.0.50 port 22 ssh2
+May 15 10:02:03 server sshd[1253]: Failed password for admin from 10.0.0.50 port 22 ssh2
+May 15 10:03:00 server sshd[1260]: Invalid user nobody from 203.0.113.5 port 22 ssh2
+May 15 10:03:01 server sshd[1261]: Invalid user test from 203.0.113.5 port 22 ssh2
+May 15 10:03:02 server sshd[1262]: Invalid user guest from 203.0.113.5 port 22 ssh2
+May 15 10:04:00 server sudo: admin : TTY=pts/0 ; USER=root ; COMMAND=/bin/su -
+May 15 10:05:00 server sshd[1270]: Accepted password for alice from 10.0.0.10 port 22 ssh2
+May 15 10:06:00 server sshd[1275]: Failed password for root from 192.168.1.200 port 22 ssh2
+May 15 10:06:01 server sshd[1276]: Failed password for root from 192.168.1.200 port 22 ssh2
+May 15 10:06:02 server sshd[1277]: Failed password for root from 192.168.1.200 port 22 ssh2
+May 15 10:06:03 server sshd[1278]: Failed password for root from 192.168.1.200 port 22 ssh2
+May 15 10:07:00 server sudo: bob : TTY=pts/1 ; USER=root ; COMMAND=/usr/bin/apt update
